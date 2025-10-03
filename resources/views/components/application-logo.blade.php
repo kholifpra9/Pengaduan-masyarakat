@@ -1,0 +1,1 @@
+<img src="{{ asset('storage/asset/images/logo-cianjur.png') }}" alt="Logo Kabupaten Cianjur" class="h-20 w-auto">
