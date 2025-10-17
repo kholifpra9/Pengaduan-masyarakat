@@ -81,7 +81,7 @@
     {{-- BUKTI (opsional teks saja, karena Dompdf kurang cocok untuk path asset relatif jika remote) --}}
     @if(!empty($pengaduan->bukti_aduan))
         <div class="label" style="margin-top:14px;">Bukti Aduan</div>
-        <div class="muted">Terlampir pada sistem: {{ storage_path('app/public/'.$pengaduan->bukti_aduan) }}</div>
+        <img src="{{ public_path('storage/' . $pengaduan->bukti_aduan) }}" alt="Bukti Aduan" style="max-width:25%; height:auto;"/>
     @endif
 
     {{-- TTD --}}

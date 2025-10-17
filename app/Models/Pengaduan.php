@@ -18,4 +18,9 @@ class Pengaduan extends Model
         'status',
         'user_id',
     ];
+
+    public function detailPengaduan()
+    {
+        return $this->hasOne(DetailPengaduan::class);
+    }
 }

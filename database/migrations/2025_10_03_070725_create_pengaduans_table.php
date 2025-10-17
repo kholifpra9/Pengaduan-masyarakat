@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('lokasi_kejadian', 255);
             $table->date('tanggal_kejadian');
             $table->text('isi_aduan');
-            $table->string('bukti_aduan', 255);
+            $table->string('bukti_aduan', 255)->nullable();
             $table->enum('status', ['belum ditinjau', 'ditinjau', 'selesai'])->default('belum ditinjau');
             $table->foreignId('user_id')
                   ->constrained('users');

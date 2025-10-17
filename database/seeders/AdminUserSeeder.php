@@ -30,7 +30,7 @@ class AdminUserSeeder extends Seeder
             [
                 'name' => $name,
                 'password' => Hash::make($pass),
-                
+                'no_telp'   => '085965656',
             ]
         );
 

@@ -104,7 +104,12 @@ class PengaduanController extends Controller
             Str::slug(Str::limit($pengaduan->judul_aduan ?? 'aduan', 60, ''))
         );
 
-        $pdf = Pdf::loadView('pengaduans.print', compact('pengaduan'))->setPaper('a4');
+        // Ensure correct image path
+        $pdf = Pdf::loadView('pengaduans.print', compact('pengaduan'))
+            ->setPaper('a4')
+            ->set_option('isHtml5ParserEnabled', true) 
+            ->set_option('isPhpEnabled', true); 
+
         return $pdf->download($filename);
     }
 }
